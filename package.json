@@ -1,0 +1,13 @@
+{
+  "name": "diabolocom-tech-task",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "test": "pnpm -r --parallel --aggregate-output test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.14.0"
+}

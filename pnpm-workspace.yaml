@@ -1,0 +1,3 @@
+packages:
+  - "e2e/web_tests"
+  - "e2e/api_tests"
